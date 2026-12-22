@@ -1,17 +1,25 @@
 Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
-BotClock R5 PCB (5-board batch),PCB,1,5.00,5.00,https://www.pcbway.com/pcb_prototype/2_Layer_pcb/100x100mm.html,PCBWay,Grant,Online quote for five 85.5 × 52 mm two-layer boards. One used per clock. PCB/gerbers.zip. PCB shipping pending.
+BotClock R5 PCB (5-board batch),PCB,1,5.00,5.00,https://www.pcbway.com/pcb_prototype/2_Layer_pcb/100x100mm.html,PCBWay,Grant,Online quote for five 85.5 × 52 mm two-layer boards. One used per clock. PCB/gerbers.zip. Shipping listed separately.
 Seeed Studio XIAO ESP32C3,Part,1,5.25,5.25,https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/113991054/16652880,DigiKey,Grant,"U1. Wi-Fi controller, 113991054. Check antenna is included."
 Gateron KS-3 Milky Yellow Pro (18-pack),Part,1,4.14,4.14,https://divinikey.com/collections/best-sellers/products/gateron-ks-3-milky-yellow-pro-linear-switches,Divinikey,Grant,Use 4 MX switches for SW1–SW4.
 "White blank DSA keycap, 1u",Part,4,0.56,2.24,https://zkeebs.com/products/blank-dsa-1u-keycaps,Zkeebs,Grant,"Choose White, MX stem. One per switch."
-"2.25-inch ST7789 SPI TFT, 76 × 284",Part,1,1.67,1.67,https://www.tztstore.com/goods/show-8268.html,TZT,Grant,"Check 8-pin male header, pin order and 73.15 × 21.08 mm carrier fit before ordering."
-TDK PS1240P02BT passive piezo,Part,1,0.73,0.73,https://www.digikey.com/en/products/detail/tdk-corporation/PS1240P02BT/445-2525-3-ND/935924,DigiKey,Grant,"BZ1. 3 V, 4 kHz. Form the 5 mm leads outward to 7.6 mm pitch. Check clearance for 12.2 mm body."
+"2.25-inch ST7789 SPI TFT, 76 × 284",Part,1,5.99,5.99,https://www.ebay.com/itm/227463264807,eBay,Grant,"Cart shows free USPS Ground Advantage to 66048. Verify destination, 8-pin header and 73.15 × 21.08 mm fit before ordering."
+TDK PS1240P02BT passive piezo,Part,1,0.77,0.77,https://www.digikey.com/en/products/detail/tdk-corporation/PS1240P02BT/445-2525-3-ND/935924,DigiKey,Grant,"BZ1. 3 V, 4 kHz. Form the 5 mm leads outward to 7.6 mm pitch. Check clearance for 12.2 mm body."
 "Straight male header, 1 × 8, 2.54 mm",Part,1,2.76,2.76,https://www.digikey.com/en/products/detail/amphenol-cs-fci/68000-108HLF/1492956,DigiKey,Grant,J1. Single Amphenol 68000-108HLF for female jumper leads.
-20 cm female-to-female jumpers (40-pack),Part,1,9.95,9.95,https://www.adafruit.com/product/4447,Adafruit,Grant,Use 8 leads at 2.54 mm pitch from J1 to the TFT.
+20 cm female-to-female jumpers (40-pack),Part,1,9.95,9.95,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4447/11503291,DigiKey,Grant,Use 8 leads at 2.54 mm pitch from J1 to the TFT.
 M3 × 5 × 4 mm brass heat-set inserts (100-pack),Part,1,9.99,9.99,https://west3d.com/products/m3x4x5-threaded-heat-inserts,West3D,Grant,"Use 8 inserts, 5 mm OD and 4 mm long. Four for the PCB and four for the deck."
 M3 × 8 mm button-head screw,Part,4,0.06,0.24,https://boltdepot.com/Product-Details?product=7219,Bolt Depot,Grant,PCB mounting holes H1–H4.
 M3 × 16 mm button-head screw,Part,4,0.07,0.28,https://boltdepot.com/Product-Details?product=7222,Bolt Depot,Grant,Secures the top deck to the chassis.
 BotClock Chassis enclosure print,3D printed,1,6.73,6.73,https://www.pcbway.com/rapid-prototyping/manufacture/?reffercode=SS&type=2,PCBWay,Grant,"White FDM PETG, CAD/STL/Chassis.stl. One per clock. Online quote."
 BotClock Deck enclosure print,3D printed,1,2.49,2.49,https://www.pcbway.com/rapid-prototyping/manufacture/?reffercode=SS&type=2,PCBWay,Grant,"White FDM PETG, CAD/STL/Deck.stl. One per clock. Online quote."
 BotClock Rear enclosure print,3D printed,1,2.49,2.49,https://www.pcbway.com/rapid-prototyping/manufacture/?reffercode=SS&type=2,PCBWay,Grant,"White FDM PETG, CAD/STL/Rear.stl. One per clock. Online quote."
-PCBWay Global Direct shipping (enclosure),Shipping,1,8.33,8.33,https://www.pcbway.com/rapid-prototyping/manufacture/?reffercode=SS&type=2,PCBWay,Grant,US estimate for the three enclosure prints only. Combined shipping with PCB pending. Excludes duties and taxes.
-Total,,,,62.29,,,,
+PCBWay Global Direct shipping (enclosure),Shipping,1,8.33,8.33,https://www.pcbway.com/rapid-prototyping/manufacture/?reffercode=SS&type=2,PCBWay,Grant,US estimate for the three enclosure prints only. Excludes duties and taxes.
+DigiKey USPS Ground Advantage,Shipping,1,4.99,4.99,,DigiKey,Grant,"Cart estimate for U1, J1, BZ1 and Adafruit 4447 jumpers."
+DigiKey tariff,Tax or fee,1,0.71,0.71,,DigiKey,Grant,Estimated tariff for all three components.
+Zkeebs Ground Advantage,Shipping,1,8.13,8.13,,Zkeebs,Grant,Cart estimate for four white keycaps.
+West3D standard shipping,Shipping,1,7.63,7.63,,West3D,Grant,Cart estimate for one pack of inserts.
+Bolt Depot economy shipping,Shipping,1,8.41,8.41,,Bolt Depot,Grant,Cart estimate for both screw lengths.
+Bolt Depot sales tax,Tax or fee,1,0.04,0.04,,Bolt Depot,Grant,Estimated tax on the screw order.
+PCBWay Global Direct shipping (PCB),Shipping,1,7.42,7.42,https://www.pcbway.com/orderonline.aspx,PCBWay,Grant,Separate US shipping estimate for five boards at 0.08 kg.
+Divinikey USPS Ground Advantage,Shipping,1,8.69,8.69,,Divinikey,Grant,Checkout quote for one 18-pack of Gateron switches.
+Total,,,,112.67,,,,
