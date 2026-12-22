@@ -1,0 +1,14 @@
+/build/
+*.kicad_prl
+*.lck
+*.bak
+*-backups/
+.history/
+fp-info-cache
+_autosave-*
+*.tmp
+__pycache__/
+.venv/
+.pio/
+.DS_Store
+Thumbs.db

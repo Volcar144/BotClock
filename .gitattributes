@@ -1,0 +1,8 @@
+* text=auto
+*.step -text
+*.stl -text
+*.zip -text
+*.png -text
+*.svg text eol=lf
+*.md text eol=lf
+*.py text eol=lf
